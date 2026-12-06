@@ -30,7 +30,7 @@ table.kv td:first-child{width:30%;background:#f1f1e8;color:var(--mut);font-weigh
 .foot{position:absolute;left:15mm;right:15mm;bottom:7mm;display:flex;justify-content:space-between;align-items:center;font-size:6.4pt;letter-spacing:.12em;color:var(--mut);text-transform:uppercase}
 .sq i{display:inline-block;width:2.4mm;height:2.4mm;margin-left:1.2mm}
 .total{display:flex;justify-content:space-between;align-items:center;background:var(--ink);color:#fff;padding:3.6mm 5mm;margin:3mm 0}.total span{font-family:monospace;font-size:7.4pt;letter-spacing:.14em;text-transform:uppercase;color:var(--yel)}.total strong{font-size:17pt;font-family:'Space Mono','DejaVu Sans Mono',monospace}
-.pay{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.6mm}
-.card{border:1px solid var(--ink);padding:2.6mm 3.4mm;background:#fff}.card small{display:block;font-family:monospace;font-size:6.6pt;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}.card strong{font-size:9.6pt}.card em{display:block;font-style:normal;font-size:8pt;margin-top:.6mm}
+.pay{display:grid;grid-template-columns:repeat(4,1fr);gap:2.6mm}
+.card{border:1px solid var(--ink);padding:2.6mm 3.4mm;background:#fff}.card small{display:block;font-family:monospace;font-size:6.6pt;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}.card strong{font-size:8.6pt}.card em{display:block;font-style:normal;font-size:8pt;margin-top:.6mm}
 .card.dk{background:var(--ink);color:#fff}.card.dk small{color:var(--yel)}.card.dk strong,.card.dk em{color:#fff}
 @media print{body{background:none}.page{margin:0}}
