@@ -1,0 +1,23 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><title>Cuenta de cobro</title><style>%%CSS%%</style></head><body>
+<section class="page">
+ <div class="top"><span>Factura &amp; pago</span><span>%%BRAND%% /%%YEAR%%</span></div>
+ <div class="hero" style="height:50mm"><div class="blob b1" style="height:40mm;width:50mm"></div><div class="blob b2" style="bottom:-4mm"></div>
+  <h1>Pagar<i>●</i><br>debería ser<br>fácil<i>●</i></h1><div class="tag" style="bottom:2mm">// CUENTA DE COBRO N.º <span class="f" contenteditable style="min-width:14mm">[001]</span> · <span contenteditable>[dd/mm/aaaa]</span></div></div>
+ <h2><span>01</span> Prestador del servicio</h2>
+ <table class="kv"><tr><td>Nombre completo</td><td>%%NAME%%</td></tr><tr><td>Documento</td><td>%%CC_LINE%%</td></tr><tr><td>Marca</td><td>%%BRAND_SHORT%% · independiente</td></tr></table>
+ <h2><span>02</span> Cliente y concepto</h2>
+ <table class="kv" contenteditable>
+  <tr><td>Cliente</td><td>[Nombre o razón social] · C.C./NIT [____]</td></tr>
+  <tr><td>Concepto</td><td>[Servicio · modalidad A (mensual) o B (hito/fase) · según contrato del dd/mm/aaaa]</td></tr>
+  <tr><td>Periodo / hito</td><td>[Del dd/mm al dd/mm  ·  o  ·  Fase / entrega]</td></tr>
+  <tr><td>Valor en letras</td><td>[____ pesos colombianos]</td></tr></table>
+ <div class="total"><span>Valor a pagar</span><strong contenteditable>$[____] COP</strong></div>
+ <h2><span>03</span> Formas de pago</h2>
+ <div class="pay">%%PAYBLOCK%%</div>
+ <p style="font-size:7.8pt;color:var(--mut);margin:2.5mm 0 0">Envía el comprobante por WhatsApp con el nombre de quien paga y el concepto. Pagar por la llave Bre-B es inmediato.</p>
+ <h2><span>04</span> Registro de pagos</h2>
+ <table class="kv" contenteditable><tr><td>Fecha</td><td>Monto · quién pagó · medio · comprobante</td></tr><tr><td>[ ]</td><td>[ ]</td></tr><tr><td>[ ]</td><td>[ ]</td></tr></table>
+ <p style="font-size:7.8pt;margin:1.5mm 0 0">☐ Declaro que no estoy obligado a expedir factura según la legislación tributaria vigente (confirmar con un contador).</p>
+ <div class="sign" style="margin-top:3mm"><div><strong>%%NAME%%</strong>Firma del prestador</div><div><strong>&nbsp;</strong>Recibido (cliente)</div></div>
+ <div class="foot"><span>PG 01/01</span><span class="sq"><i style="background:#a9e2d8"></i><i style="background:#f7e082"></i><i style="background:#cfebc0"></i><i style="background:#e0494a"></i><i style="background:#777"></i></span></div>
+</section></body></html>

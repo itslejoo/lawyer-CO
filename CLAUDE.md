@@ -8,7 +8,7 @@ Skills y un agente (`agents/abogado-colombia.md`) de apoyo jurídico para Colomb
 ## Comandos
 - Generar zips de skills: `bash scripts/build-skill-zips.sh` (no usar `| head`: falla por SIGPIPE).
 - Instalar agente y skills: `./scripts/install.sh [--dry-run]`.
-- Generar contrato personalizado: `python3 scripts/render-contrato.py mis-datos.json salida.html`.
+- Generar contrato personalizado: `python3 scripts/render-contrato.py mis-datos.json carpeta-salida/` (genera contrato y cuenta de cobro por separado).
 - Revisar privacidad antes de publicar: `./scripts/check-privacy.sh`.
 
 ## Estructura
