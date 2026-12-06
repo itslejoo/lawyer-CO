@@ -1,0 +1,10 @@
+dist/
+*.docx
+.DS_Store
+
+# Datos personales: NUNCA al repo
+mis-datos*.json
+!docs/mis-datos.ejemplo.json
+private/
+*.privado.*
+*.pdf

@@ -1,0 +1,16 @@
+Skills legales para Colombia
+
+Obra derivada del plugin «Legal» de Anthropic, PBC
+(https://github.com/anthropics/knowledge-work-plugins/tree/main/legal),
+distribuido con licencia Apache 2.0 (ver LICENSE), a través de una primera adaptación
+al derecho español y de la UE ("las 9 skills", publicada en
+https://github.com/victorcorralsocial/skills-claude).
+
+Cambios respecto a esa versión (diciembre de 2026):
+- Adaptación completa a Colombia: se eliminó el derecho español y de la UE (ET, LAU, RGPD, LOPDGDD, LSSI, eIDAS, BOE, AEPD...).
+- Fichas de referencia nuevas (carpeta references/) con citas y enlaces a fuentes oficiales colombianas, comprobadas el 05-12-2026.
+- Nuevas plantillas de contratos para freelancers y prestadores de servicios (carpeta templates/).
+- Reescritura de las reglas de cada skill para el contexto colombiano (SIC, DIAN, UGPP, CST, Ley 1581 de 2012, Ley 23 de 1982, Ley 527 de 1999).
+
+No es un producto de Anthropic ni está respaldado por Anthropic.
+No es asesoramiento jurídico.
